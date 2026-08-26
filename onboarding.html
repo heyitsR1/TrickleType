@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Welcome to TrickleType</title>
+  <link rel="stylesheet" href="onboarding.css" />
+</head>
+<body>
+  <div class="page">
+
+    <!-- Hero -->
+    <div class="hero">
+      <div class="hero-logo">
+        <svg width="32" height="32" viewBox="0 0 24 24" fill="none">
+          <path d="M12 2C12 2 6 10 6 14.5C6 17.81 8.69 20.5 12 20.5C15.31 20.5 18 17.81 18 14.5C18 10 12 2 12 2Z" fill="#4BA3C3" />
+          <rect x="9.5" y="11" width="5" height="1.2" rx="0.6" fill="rgba(255,255,255,0.9)" />
+          <rect x="11.4" y="11" width="1.2" height="5.5" rx="0.6" fill="rgba(255,255,255,0.9)" />
+        </svg>
+        <span class="hero-logo-text">TrickleType</span>
+      </div>
+      <h1>Your writing, <span>naturally delivered</span></h1>
+      <p>Paste a draft, pick how long it should take, and TrickleType types it into your Google Doc one character at a time.</p>
+    </div>
+
+    <!-- Demo video (nothing loads from YouTube until you press play) -->
+    <p class="section-title">See it in action</p>
+    <div class="video-wrap">
+      <button class="video-facade" id="videoFacade" aria-label="Play the TrickleType demo video">
+        <span class="video-play">
+          <svg width="30" height="30" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M8 5.5v13l11-6.5z" />
+          </svg>
+        </span>
+        <span class="video-label">Watch how it works</span>
+        <span class="video-note">2:31 · loads from YouTube only when you press play</span>
+      </button>
+      <p class="video-fallback">
+        Video not loading?
+        <a href="https://youtu.be/7YmfQ66gam8" target="_blank" rel="noopener noreferrer">Watch it on YouTube ↗</a>
+      </p>
+    </div>
+
+    <div class="hero-ctas">
+      <button class="btn-primary" data-action="start">Open a Google Doc &amp; start</button>
+    </div>
+
+    <!-- How it works -->
+    <p class="section-title">Three steps</p>
+    <div class="steps">
+      <div class="step">
+        <div class="step-num">1</div>
+        <h3>Open a Google Doc</h3>
+        <p>Any doc you can edit. Click the TrickleType icon to open the side panel.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">2</div>
+        <h3>Paste and pick a duration</h3>
+        <p>Drop your text in, then choose anything from 1 minute to 4 hours.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">3</div>
+        <h3>Hit Start Writing</h3>
+        <p>The first character lands straight away, and the rest follow at a human pace.</p>
+      </div>
+    </div>
+
+    <!-- Things that trip people up -->
+    <p class="section-title">Two things worth knowing</p>
+    <div class="notes">
+      <div class="note">
+        <h3>Short text + long duration = long gaps</h3>
+        <p>Your text is spread across the whole duration you pick. Twenty characters over an hour
+          means minutes between keystrokes, and the doc will look idle. The panel shows the exact
+          pace before you start — if the gaps look too long, pick a shorter duration.</p>
+      </div>
+      <div class="note">
+        <h3>Keep the doc tab in front</h3>
+        <p>Chrome slows down background tabs. TrickleType catches up when you come back, but for
+          the smoothest typing, leave the Google Doc visible — or pop it into its own window.</p>
+      </div>
+    </div>
+
+    <div class="hero-ctas">
+      <button class="btn-primary" data-action="start">Open a Google Doc &amp; start</button>
+    </div>
+
+    <p class="footer-note">
+      Free, no account. Your text never leaves your browser.<br />
+      Questions? <a href="mailto:support@tailsgate.com">support@tailsgate.com</a>
+    </p>
+
+  </div>
+  <script src="onboarding.js"></script>
+</body>
+</html>

@@ -1,0 +1,93 @@
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400 800;
+  font-display: swap;
+  src: url('fonts/Inter-latin.woff2') format('woff2');
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background: #121820;
+  color: #e4eaf0;
+  -webkit-font-smoothing: antialiased;
+  min-height: 100vh;
+}
+
+.page { max-width: 720px; margin: 0 auto; padding: 48px 24px 64px; }
+
+/* Hero */
+.hero { text-align: center; margin-bottom: 56px; }
+.hero-logo { display: flex; align-items: center; justify-content: center; gap: 12px; margin-bottom: 24px; }
+.hero-logo-text { font-size: 26px; font-weight: 800; letter-spacing: -0.5px; }
+.hero h1 { font-size: 36px; font-weight: 800; letter-spacing: -0.8px; line-height: 1.2; margin-bottom: 16px; }
+.hero h1 span { color: #4BA3C3; }
+.hero p { font-size: 16px; color: #8a9bb0; line-height: 1.7; max-width: 480px; margin: 0 auto 32px; }
+.hero-ctas { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; margin-bottom: 56px; }
+
+/* Buttons */
+.btn-primary {
+  padding: 13px 28px; border: none; border-radius: 12px;
+  background: linear-gradient(135deg, #5BB8D4 0%, #4BA3C3 50%, #3D8EB0 100%);
+  color: #fff; font-size: 15px; font-weight: 700; cursor: pointer;
+  box-shadow: 0 2px 16px rgba(75,163,195,0.25); transition: all 0.2s;
+  font-family: inherit;
+}
+.btn-primary:hover { transform: translateY(-1px); box-shadow: 0 4px 24px rgba(75,163,195,0.35); }
+
+.btn-secondary {
+  padding: 13px 28px; border: 1px solid rgba(255,255,255,0.08); border-radius: 12px;
+  background: rgba(255,255,255,0.03); color: #e4eaf0; font-size: 15px; font-weight: 600;
+  cursor: pointer; transition: all 0.2s; font-family: inherit;
+}
+.btn-secondary:hover { background: rgba(255,255,255,0.06); border-color: rgba(255,255,255,0.12); }
+
+/* Demo video */
+.video-wrap { margin-bottom: 24px; }
+.video-fallback { text-align: center; font-size: 12px; color: #556678; margin-top: 12px; }
+.video-fallback a { color: #4BA3C3; text-decoration: none; }
+.video-fallback a:hover { text-decoration: underline; }
+.video-wrap .video-facade,
+.video-wrap .video-frame {
+  width: 100%; aspect-ratio: 16 / 9;
+  border-radius: 14px; border: 1px solid rgba(255,255,255,0.06);
+}
+.video-wrap .video-frame { display: block; }
+.video-wrap .video-facade {
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px;
+  background: radial-gradient(circle at 50% 45%, rgba(75,163,195,0.16), rgba(23,32,41,0.92) 70%);
+  color: #e4eaf0; font-family: inherit; cursor: pointer; transition: border-color 0.2s, transform 0.2s;
+}
+.video-wrap .video-facade:hover { border-color: rgba(75,163,195,0.4); transform: translateY(-1px); }
+.video-play {
+  display: flex; align-items: center; justify-content: center;
+  width: 62px; height: 62px; border-radius: 50%;
+  background: linear-gradient(135deg, #5BB8D4, #3D8EB0); color: #fff;
+  box-shadow: 0 4px 22px rgba(75,163,195,0.35); padding-left: 4px;
+  transition: transform 0.2s;
+}
+.video-facade:hover .video-play { transform: scale(1.06); }
+.video-label { font-size: 15px; font-weight: 700; }
+.video-note { font-size: 11px; color: #556678; }
+.video-frame { background: #000; }
+
+/* Steps */
+.section-title { font-size: 13px; font-weight: 700; color: #556678; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 20px; text-align: center; }
+
+.steps { display: flex; gap: 16px; margin-bottom: 56px; flex-wrap: wrap; }
+.step { flex: 1; min-width: 180px; background: rgba(23,32,41,0.88); border: 1px solid rgba(255,255,255,0.06); border-radius: 14px; padding: 20px; }
+.step-num { width: 32px; height: 32px; border-radius: 50%; background: rgba(75,163,195,0.12); border: 1px solid rgba(75,163,195,0.25); color: #4BA3C3; font-size: 14px; font-weight: 700; display: flex; align-items: center; justify-content: center; margin-bottom: 12px; }
+.step h3 { font-size: 14px; font-weight: 700; margin-bottom: 6px; }
+.step p { font-size: 12px; color: #8a9bb0; line-height: 1.6; }
+
+/* Things worth knowing */
+.notes { display: flex; gap: 16px; margin-bottom: 40px; flex-wrap: wrap; }
+.note { flex: 1; min-width: 260px; background: rgba(23,32,41,0.88); border: 1px solid rgba(255,255,255,0.06); border-radius: 14px; padding: 20px; }
+.note h3 { font-size: 13px; font-weight: 700; margin-bottom: 6px; }
+.note p { font-size: 12px; color: #8a9bb0; line-height: 1.65; }
+
+/* Footer note */
+.footer-note { text-align: center; font-size: 12px; color: #556678; line-height: 1.7; margin-top: 40px; }
+.footer-note a { color: #4BA3C3; text-decoration: none; }
